@@ -8,17 +8,22 @@ DLLLIB =            \
      wgserver.lib   \
      galgsbl.lib
 
+!if $(OS) == WG2
+DLLLIB = $(DLLLIB) $(BORLAND)\lib\mathh.lib ${DOSEXT}\bc4\lib\phapi.lib
+MATHDLL = $(DOSEXT)\bc4\lib\fpdmy
+DEFILE = $(WGLIBDIR)\mathdef.def
+!endif
+
 OBJFILES =          \
-     ezedmpst.obj     
+     ${TEMPDIR}\ezedmpst.obj     
 
 ezedmpst.dll:       \
      $(GCBUILD)     \
-     ezedmpst.h     \
      $(OBJFILES)    \
      $(DLLLIB)      \
      $(DEFILE)
      $(LINK) $(LIBCMD) @&&|
-$(PRODLL) $(OBJFILES)
+$(PRODLL) ${MATHDLL} $(OBJFILES)
 $(RUNDIR)\$&
 $(RUNDIR)\$&
 $(DLLLIB) $(LINKDLL)
