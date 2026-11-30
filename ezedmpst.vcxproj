@@ -22,9 +22,9 @@
     <VCProjectVersion>16.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
     <ProjectGuid>{E01B2DFF-DD13-4C57-932C-C1A37BC74886}</ProjectGuid>
-    <RootNamespace>elwdmpst</RootNamespace>
+    <RootNamespace>ezedmpst</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
-    <ProjectName>elwdmpst</ProjectName>
+    <ProjectName>ezedmpst</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -99,7 +99,7 @@
       <GenerateDebugInformation>DebugFull</GenerateDebugInformation>
       <AdditionalLibraryDirectories>$(SolutionDir)lib\importlibs;$(SolutionDir)lib\wg32</AdditionalLibraryDirectories>
       <AdditionalDependencies>wgserver_lib.lib; galgsbl_lib.lib</AdditionalDependencies>
-      <ModuleDefinitionFile>ELWDMPST_EXP.DEF</ModuleDefinitionFile>
+      <ModuleDefinitionFile>EZEDMPST_EXP.DEF</ModuleDefinitionFile>
       <OptimizeReferences>false</OptimizeReferences>
       <EnableCOMDATFolding>false</EnableCOMDATFolding>
     </Link>
@@ -123,7 +123,7 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <AdditionalLibraryDirectories>$(SolutionDir)lib\importlibs;$(SolutionDir)lib\wg32</AdditionalLibraryDirectories>
       <AdditionalDependencies>wgserver_lib.lib; galgsbl_lib.lib</AdditionalDependencies>
-      <ModuleDefinitionFile>ELWDMPST_EXP.DEF</ModuleDefinitionFile>
+      <ModuleDefinitionFile>EZEDMPST_EXP.DEF</ModuleDefinitionFile>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
@@ -157,14 +157,14 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <None Include="ELWDMPST_EXP.DEF" />
-    <None Include="ELWDMPST_LIB.DEF" />
+    <None Include="EZEDMPST_EXP.DEF" />
+    <None Include="EZEDMPST_LIB.DEF" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="ELWDMPST.H" />
+    <ClInclude Include="EZEDMPST.H" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="ELWDMPST.C" />
+    <ClCompile Include="EZEDMPST.C" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

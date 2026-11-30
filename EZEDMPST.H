@@ -1,4 +1,4 @@
-/*  Message-number definitions derived from "ELWDMPST.MSG"  */
+/*  Message-number definitions derived from "EZEDMPST.MSG"  */
 
 #define PSTKEY      1
 #define PSTSEC      3

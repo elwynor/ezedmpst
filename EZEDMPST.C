@@ -13,8 +13,8 @@
  *                 Color .MSG file messages                                  *
  *                 10/5/95 - Version 1.4                                     *
  *                 Remove access code requirement                            *
- *  		          Add option to "beep" users receiving message              *
- *		             Add option to not pester users in The Editor		        *
+ *                 Add option to "beep" users receiving message              *
+ *		             Add option to not pester users in The Editor              *
  *                 Move message from LEVEL4 {} CNF to LEVEL6 {}              *
  *                 7/24/96 - Version 1.4W                                    *
  *                 Converted for WG3.0 By Mike Baker of Risfter Ent.         *
@@ -22,9 +22,11 @@
  *                 Converted for WG3.2 By Rick Hadsall/Elwynor Technologies  *
  *                 7/1/2024  - Version 1.5                                   *
  *                 Converted for MBBS V10                                    *
+ *                 11/29/2026 - Version 1.5                                  *
+ *                 Rename back to "EZE" ISV tag by Rick Hadsall              *
  *                                                                           *
  *       Copyright (C) 1995 by EzSoft. All rights reserved.                  *
- *       Copyright (C) 2004-2024 Elwynor Technologies. All Rights Reserved.  *
+ *       Copyright (C) 2004-2026 Elwynor Technologies. All Rights Reserved.  *
  *                                                                           *
  * This program is free software: you can redistribute it and/or modify      *
  * it under the terms of the GNU Affero General Public License as published  *
@@ -39,36 +41,14 @@
  * You should have received a copy of the GNU Affero General Public License  *
  * along with this program. If not, see <https://www.gnu.org/licenses/>.     *
  *                                                                           *
- * Additional Terms for Contributors:                                        *
- * 1. By contributing to this project, you agree to assign all right, title, *
- *    and interest, including all copyrights, in and to your contributions   *
- *    to Rick Hadsall and Elwynor Technologies.                              *
- * 2. You grant Rick Hadsall and Elwynor Technologies a non-exclusive,       *
- *    royalty-free, worldwide license to use, reproduce, prepare derivative  *
- *    works of, publicly display, publicly perform, sublicense, and          *
- *    distribute your contributions                                          *
- * 3. You represent that you have the legal right to make your contributions *
- *    and that the contributions do not infringe any third-party rights.     *
- * 4. Rick Hadsall and Elwynor Technologies are not obligated to incorporate *
- *    any contributions into the project.                                    *
- * 5. This project is licensed under the AGPL v3, and any derivative works   *
- *    must also be licensed under the AGPL v3.                               *
- * 6. If you create an entirely new project (a fork) based on this work, it  *
- *    must also be licensed under the AGPL v3, you assign all right, title,  *
- *    and interest, including all copyrights, in and to your contributions   *
- *    to Rick Hadsall and Elwynor Technologies, and you must include these   *
- *    additional terms in your project's LICENSE file(s).                    *
- *                                                                           *
- * By contributing to this project, you agree to these terms.                *
- *                                                                           *
  *****************************************************************************/
 
 #include "gcomm.h"
 #include "majorbbs.h"
 #include "protstuf.h"
-#include "elwdmpst.h"
+#include "ezedmpst.h"
 
-VOID EXPORT init__elwdmpst( VOID );      /* module initializer */
+VOID EXPORT init__ezedmpst( VOID );      /* module initializer */
 GBOOL dmpstinput( VOID );                /* module user input handler */
 VOID clsdmpst( VOID );                   /* BBS shutdown routine */
 VOID dmpst( VOID );                      /* the main routine - bug the DEMOs */
@@ -97,12 +77,12 @@ CHAR *DMPST_VER="1.5";       /* program version number */
 CHAR *editorname;            /* the name of the Editor module */
 INT bugineditor;             /* 1 if pester users in the Editor, 0 if don't */
 
-VOID EXPORT init__elwdmpst( VOID )          /* the module initialization routine */
+VOID EXPORT init__ezedmpst( VOID )          /* the module initialization routine */
 {
-	shocst(spr("ELW Announcer %s", DMPST_VER), "Copyright 2021-2024 Elwynor Technologies - www.elwynor.com");
-	stzcpy(dmpstmod.descrp, gmdnam("elwdmpst.mdf"),MNMSIZ);
+	shocst(spr("Announcer v%s", DMPST_VER), "(C) Copyright 2021-2026 Elwynor Technologies - www.elwynor.com");
+	stzcpy(dmpstmod.descrp, gmdnam("ezedmpst.mdf"),MNMSIZ);
 	dmpststat=register_module(&dmpstmod);
-	dmpstmbk=opnmsg("elwdmpst.mcv");
+	dmpstmbk=opnmsg("ezedmpst.mcv");
 	dmpstsecs=numopt(PSTSEC, 30, 3600);
 	beepusers=ynopt(DOBEEP);
 	bugineditor=ynopt(EDITBUG);

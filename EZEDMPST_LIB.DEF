@@ -1,6 +1,6 @@
-; Filename: ELWDMPST_LIB.DEF
-LIBRARY ELWDMPST.DLL
+; Filename: EZEDMPST_LIB.DEF
+LIBRARY EZEDMPST.DLL
 ; *** Visual Studio 2019 EXPORT ALIASES ONLY ***
-; Announcer - Copyright (c) 2024 Elwynor Technologies
+; Announcer by EzSoft - Copyright (c) 2026 Elwynor Technologies
 EXPORTS
-    init__elwdmpst=_init__elwdmpst	@1
+    init__ezedmpst=_init__ezedmpst	@1

@@ -1,5 +1,5 @@
 
-LEVEL3 {Elwynor Technologies: Announcer}
+LEVEL3 {EzSoft: Announcer}
 
  This is the key level that a user must have to not see
  the broadcase message. For example, if you want only demo
@@ -8,7 +8,7 @@ LEVEL3 {Elwynor Technologies: Announcer}
 PSTKEY {PAYING} S 15 Key to not be pestered
 
 
-LEVEL4 {Elwynor Technologies: Announcer}
+LEVEL4 {EzSoft: Announcer}
 
  This is the number of seconds between each message
  broadcast.
@@ -34,7 +34,7 @@ EDITBUG { Send message to users in the Editor? NO} B
 EDTNAM {Editor} S 24 Name of Editor module
 
 
-LEVEL6 {Elwynor Technologies: Announcer}
+LEVEL6 {EzSoft: Announcer}
 
  This is the actual message that users will see.
 

@@ -1,5 +1,5 @@
 ###############################################################################
-#####               This makefile generates ELWDMPST.DLL                   #####
+#####               This makefile generates EZEDMPST.DLL                   #####
 ###############################################################################
 !include $(WGDEV)\src\gcrules.mak
 
@@ -9,11 +9,11 @@ DLLLIB =            \
      galgsbl.lib
 
 OBJFILES =          \
-     elwdmpst.obj     
+     ezedmpst.obj     
 
-elwdmpst.dll:       \
+ezedmpst.dll:       \
      $(GCBUILD)     \
-     elwdmpst.h     \
+     ezedmpst.h     \
      $(OBJFILES)    \
      $(DLLLIB)      \
      $(DEFILE)

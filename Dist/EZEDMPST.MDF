@@ -1,8 +1,10 @@
-; ELWDMPST.MDF
+; EZEDMPST.MDF
 
 Module Name: Announcer
 
 Developer: Elwynor Technologies
+
+Original Developer: EzSoft
 
 UNCONDITIONAL
 INTERNAL
@@ -14,8 +16,8 @@ Install:
 
 Online user manual:
 
-DLLs: ELWDMPST
-MSGs: ELWDMPST
+DLLs: EZEDMPST
+MSGs: EZEDMPST
 
 Btrieve page size: 0
 Btrieve files:     0

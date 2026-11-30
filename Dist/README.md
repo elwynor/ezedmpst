@@ -6,7 +6,8 @@
             /_/  |_/_/ /_/_/ /_/\____/\__,_/_/ /_/\___/\___/_/
                                                                          
                                 version 1.5
-                   Copyright (c) 2021-24 Elwynor Technologies
+                          By: EzSoft (EZE)
+                   Copyright (c) 2021-26 Elwynor Technologies
 
 </pre>
 
@@ -48,8 +49,7 @@
  
 ## LICENSE
 
- This project is licensed under the AGPL v3. Additional terms apply to 
- contributions and derivative projects. Please see the LICENSE file for 
+ This project is licensed under the AGPL v3. Please see the LICENSE file for 
  more details.
 
 ## CONTRIBUTING
@@ -57,25 +57,17 @@
  We welcome contributions from the community. By contributing, you agree to the
  terms outlined in the CONTRIBUTING file.
 
-## CREATING A FORK
-
- If you create an entirely new project based on this work, it must be licensed 
- under the AGPL v3, assign all right, title, and interest, including all 
- copyrights, in and to your fork to Rick Hadsall and Elwynor Technologies, and 
- you must include the additional terms from the LICENSE file in your project's 
- LICENSE file.
-
 ## COMPILATION
 
  This is a Worldgroup 3.2 / Major BBS v10 module. It's compiled using Borland
  C/C++ 5.0 for Worldgroup 3.2. If you have a working Worldgroup 3.2 development
- kit, a simple "make -f ELWDMPST" should do it! For Major BBS v10, import this
- project folder in the isv/ subtree of Visual Studio 2022, right click the
+ kit, a simple "make -f EZEDMPST" should do it! For Major BBS v10, import this
+ project folder in the isv/ subtree of Visual Studio 2026, right click the
  project name and choose build! When ready to build for "release", ensure you
  are building for release.
 
 ## PACKING UP
 
  The DIST folder includes all of the items that should be packaged up in a 
- ELWDMPST.ZIP. When unzipped in a Worldgroup 3.2 or Major BBS V10 installation 
+ EZEDMPST.ZIP. When unzipped in a Worldgroup 3.2 or Major BBS V10 installation 
  folder, it "installs" the module.
